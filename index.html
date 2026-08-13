@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>РФМШ 8 сынып — Дайындық</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="icon.svg" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="theme-color" content="#f4f6fc" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="app">
+
+  <!-- Пән таңдау экраны -->
+  <div class="screen active" id="screen-subjects">
+    <h1>РФМШ 8 сынып</h1>
+    <h2>Пәнді таңда</h2>
+    <div class="subject-grid" id="subjectGrid"></div>
+  </div>
+
+  <!-- Тақырыптар тізімі -->
+  <div class="screen" id="screen-topics">
+    <div class="topbar">
+      <button class="ghost" id="btnBackSubjects">← Пәндер</button>
+      <div class="subject-chip" id="subjectChip"></div>
+    </div>
+    <h1 id="topicsTitle">Тақырыптар</h1>
+    <div class="topic-list" id="topicList"></div>
+  </div>
+
+  <!-- Тақырып бойынша тест -->
+  <div class="screen" id="screen-test">
+    <div class="topbar">
+      <button class="ghost" id="btnBackTest">← Тақырыптар</button>
+    </div>
+    <div class="progress-bar"><div class="progress-bar-fill" id="progressBarFill"></div></div>
+    <div class="test-progress" id="testProgress"></div>
+    <div class="question-card">
+      <div class="question-text" id="questionText"></div>
+      <div class="options-list" id="optionsList"></div>
+      <div class="explain-box" id="explainBox" style="display:none"></div>
+    </div>
+    <div class="test-actions">
+      <button class="primary" id="btnNext" style="display:none">Келесі</button>
+    </div>
+  </div>
+
+  <!-- Нәтижелер -->
+  <div class="screen" id="screen-results">
+    <h1>Тест нәтижесі</h1>
+    <div class="result-score" id="resultScore"></div>
+    <div class="result-message" id="resultMessage"></div>
+    <div class="result-review" id="resultReview"></div>
+    <div class="result-actions">
+      <button class="primary" id="btnRetry">Қайта өту</button>
+      <button class="ghost" id="btnToTopics">Тақырыптарға</button>
+    </div>
+  </div>
+
+  <!-- Еске салғыштар -->
+  <div class="screen" id="screen-notif">
+    <div class="topbar">
+      <button class="ghost" id="btnBackFromNotif">← Артқа</button>
+    </div>
+    <h1>Еске салғыштар</h1>
+    <button class="primary" id="btnRequestPerm">Хабарландыруларға рұқсат беру</button>
+    <button id="btnTestNotif">Сынақ жіберу</button>
+    <h2>Еске салу уақыты</h2>
+    <div id="slotList"></div>
+    <div class="form-row">
+      <input type="text" id="newSlotInput" placeholder="СС:ММ, мыс. 16:00" />
+      <button id="btnAddSlot">Қосу</button>
+    </div>
+    <p class="hint-text">Қолданба ашық тұрғанда жұмыс істейді (экранда немесе қойындының фонында).</p>
+  </div>
+
+</div>
+
+<button class="fab-notif" id="fabNotif" title="Еске салғыштар">🔔</button>
+
+<script src="data-math.js"></script>
+<script src="data-physics.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
